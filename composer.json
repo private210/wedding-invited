@@ -1,0 +1,9 @@
+{
+    "name": "personal/undangan",
+    "description": "undangan wedding",
+    "type": "project",
+    "minimum-stability": "stable",
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.1"
+    }
+}

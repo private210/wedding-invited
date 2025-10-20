@@ -1,0 +1,14 @@
+RewriteEngine On
+RewriteBase /
+
+# Jika file/folder beneran ada, jangan rewrite
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# URL seperti /Dima&Rendi?undangan=Tatik -> undangan.php
+RewriteCond %{QUERY_STRING} undangan=
+RewriteRule ^Dima&Rendi$ undangan.php [L,QSA]
+
+# URL seperti /Dima&Rendi (tanpa query) -> index.php
+RewriteRule ^Dima&Rendi$ index.php [L,QSA]

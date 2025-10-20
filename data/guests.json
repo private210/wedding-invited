@@ -1,0 +1,22 @@
+{
+    "Tatik": {
+        "nama": "Tatik",
+        "alamat": "Ngawi"
+    },
+    "Yono": {
+        "nama": "Yono",
+        "alamat": "Madiun"
+    },
+    "Bangkit": {
+        "nama": "Bangkit",
+        "alamat": "Ponorogo"
+    },
+    "Sumanto": {
+        "nama": "Sumanto",
+        "alamat": "Tulungagung"
+    },
+    "Kancil": {
+        "nama": "Kancil",
+        "alamat": "Kediri"
+    }
+}
